@@ -1,0 +1,34 @@
+[
+  {
+    "order_id": "ORD5001",
+    "sku": "SKU1002",
+    "quantity": 10,
+    "picking_status": "Picking",
+    "warehouse_id": "WH-SOUTH-02",
+    "bay_location": "Aisle 4, Bay B"
+  },
+  {
+    "order_id": "ORD5002",
+    "sku": "SKU1001",
+    "quantity": 50,
+    "picking_status": "Packed",
+    "warehouse_id": "WH-NORTH-01",
+    "bay_location": "Aisle 1, Bay A"
+  },
+  {
+    "order_id": "ORD5003",
+    "sku": "SKU1004",
+    "quantity": 5,
+    "picking_status": "Staged",
+    "warehouse_id": "WH-WEST-04",
+    "bay_location": "Aisle 12, Bay D"
+  },
+  {
+    "order_id": "ORD5004",
+    "sku": "SKU1003",
+    "quantity": 2,
+    "picking_status": "Pending",
+    "warehouse_id": "WH-EAST-03",
+    "bay_location": "Aisle 8, Bay C"
+  }
+]

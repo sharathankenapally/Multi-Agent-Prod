@@ -1,0 +1,38 @@
+[
+  {
+    "sku": "SKU1001",
+    "product_name": "Premium Organic Coffee Beans",
+    "category": "Beverages",
+    "current_stock": 120,
+    "reorder_point": 30,
+    "warehouse_id": "WH-NORTH-01",
+    "status": "In Stock"
+  },
+  {
+    "sku": "SKU1002",
+    "product_name": "Eco-friendly Water Bottle",
+    "category": "Accessories",
+    "current_stock": 15,
+    "reorder_point": 25,
+    "warehouse_id": "WH-SOUTH-02",
+    "status": "Low Stock"
+  },
+  {
+    "sku": "SKU1003",
+    "product_name": "Wireless Charging Pad",
+    "category": "Electronics",
+    "current_stock": 0,
+    "reorder_point": 10,
+    "warehouse_id": "WH-EAST-03",
+    "status": "Out of Stock"
+  },
+  {
+    "sku": "SKU1004",
+    "product_name": "Ergonomic Office Chair",
+    "category": "Furniture",
+    "current_stock": 45,
+    "reorder_point": 15,
+    "warehouse_id": "WH-WEST-04",
+    "status": "In Stock"
+  }
+]

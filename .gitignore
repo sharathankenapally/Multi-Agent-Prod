@@ -1,0 +1,22 @@
+# Environment files
+.env
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large installer files
+AWSCLIV2.pkg
+
+# OS files
+.DS_Store
+
+# IDE configs
+.vscode/
+.idea/

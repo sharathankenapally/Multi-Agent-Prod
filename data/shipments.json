@@ -1,0 +1,26 @@
+[
+  {
+    "shipment_id": "SH9001",
+    "order_id": "ORD5001",
+    "carrier": "FedEx",
+    "tracking_status": "In Transit",
+    "eta_timestamp": "2026-08-10T14:30:00Z",
+    "destination_city": "Austin"
+  },
+  {
+    "shipment_id": "SH9002",
+    "order_id": "ORD5002",
+    "carrier": "DHL",
+    "tracking_status": "Out for Delivery",
+    "eta_timestamp": "2026-08-08T10:00:00Z",
+    "destination_city": "Houston"
+  },
+  {
+    "shipment_id": "SH9003",
+    "order_id": "ORD5003",
+    "carrier": "UPS",
+    "tracking_status": "Shipped",
+    "eta_timestamp": "2026-08-12T16:00:00Z",
+    "destination_city": "Dallas"
+  }
+]
